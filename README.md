@@ -14,3 +14,5 @@ Work-in-progress Nintendo DSi port of the Sonic 2 (2013) RSDKv4 decompilation.
 ## Build
 ```bash
 make -f Makefile.dsi
+
+btw make a folder on your root of your sdcard name it s2dsi
